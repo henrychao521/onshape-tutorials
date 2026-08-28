@@ -3,8 +3,8 @@
 import os, subprocess, json, textwrap
 from PIL import Image, ImageDraw, ImageFont
 
-A   = "/Volumes/128G/onshape-tutorials/assets"
-OUT = "/Volumes/128G/onshape-tutorials"
+A   = "/Volumes/Work/onshape-tutorials/assets"
+OUT = "/Volumes/Work/onshape-tutorials"
 W, H = 1280, 720
 BG   = (11, 26, 43); GRID=(20,42,64); CYAN=(55,194,224); INK=(219,233,244); DIM=(127,166,196); AMBER=(245,185,72)
 FH = "/System/Library/Fonts/STHeiti Medium.ttc"        # heading
